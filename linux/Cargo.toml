@@ -1,0 +1,44 @@
+[package]
+name = "ios-app-signer"
+version = "1.15.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Sign iOS apps (.ipa, .deb, .app, .appex, .xcarchive) on Linux Mint"
+
+[features]
+default = ["gui"]
+gui = ["dep:gtk4"]
+
+[dependencies]
+zsign-rs = "0.1.2"
+zsign-core = "0.1.0"
+plist = "1.7"
+zip = { version = "7.0", default-features = false, features = ["deflate-flate2-zlib-rs", "zstd", "time"] }
+walkdir = "2.5"
+tempfile = "3.10"
+thiserror = "2.0"
+rayon = "1.11"
+x509-cert = { version = "0.2.5", features = ["pem"] }
+der = { version = "0.7", features = ["alloc", "oid", "pem"] }
+const-oid = { version = "0.9", features = ["db"] }
+ar = "0.9"
+tar = "0.4"
+flate2 = "1.1"
+bzip2-rs = "0.1"
+lzma-rs = "0.3"
+zstd = "0.14"
+ureq = "3"
+clap = { version = "4.5", features = ["derive"] }
+dirs = "7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+gtk4 = { version = "0.11", features = ["v4_6"], optional = true }
+
+[dev-dependencies]
+rand = "0.8"
+rsa = { version = "0.9", features = ["sha2"] }
+sha2 = "0.10"
+spki = { version = "0.7", features = ["alloc"] }
+pkcs8 = { version = "0.10", features = ["pem", "alloc"] }
+x509-cert = { version = "0.2.5", features = ["builder", "pem"] }

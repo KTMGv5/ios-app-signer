@@ -16,3 +16,8 @@ You can then open up iOS App Signer and select your input file, signing certific
 Thanks To
 ------
 [maciekish / iReSign](https://github.com/maciekish/iReSign): The basic process was gleaned from the source code of this project.
+
+Linux Mint / Linux Port
+------
+A native Linux port built with **Rust + `zsign-rs` + GTK 4** (desktop GUI, CLI, `.desktop` launcher, and `.deb` packaging) is available in [`linux/`](linux/README.md).
+
