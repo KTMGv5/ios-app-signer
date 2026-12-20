@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=iOS App Signer
+GenericName=iOS Code Signing Tool
+Comment=Re-sign iOS apps (.ipa, .deb, .app, .appex, .xcarchive) on Linux Mint
+Exec=ios-app-signer gui %f
+Icon=ios-app-signer
+Terminal=false
+Categories=Development;Utility;
+MimeType=application/x-ios-app;application/vnd.debian.binary-package;
+Keywords=ios;ipa;codesign;sign;mobileprovision;zsign;
+StartupNotify=true
+StartupWMClass=io.github.dantheman827.ios-app-signer
